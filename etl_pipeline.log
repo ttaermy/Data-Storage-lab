@@ -1,0 +1,96 @@
+2026-04-17 01:14:35,915 - INFO - ETL started
+2026-04-17 01:14:35,916 - ERROR - ETL failed
+Traceback (most recent call last):
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 160, in run_etl
+    existing_emails = get_existing_emails()
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 115, in get_existing_emails
+    cursor.execute("SELECT email FROM users")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+2026-04-17 01:14:44,942 - INFO - ETL started
+2026-04-17 01:14:44,943 - ERROR - ETL failed
+Traceback (most recent call last):
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 160, in run_etl
+    existing_emails = get_existing_emails()
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 115, in get_existing_emails
+    cursor.execute("SELECT email FROM users")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+2026-04-17 01:17:28,226 - INFO - ETL started
+2026-04-17 01:17:28,227 - ERROR - ETL failed
+Traceback (most recent call last):
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 160, in run_etl
+    existing_emails = get_existing_emails()
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 115, in get_existing_emails
+    cursor.execute("SELECT email FROM users")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+2026-04-17 01:18:29,897 - INFO - ETL started
+2026-04-17 01:18:29,898 - INFO - Starting extraction
+2026-04-17 01:18:30,383 - INFO - Extracted 20 rows
+2026-04-17 01:18:30,383 - INFO - Starting transformation
+2026-04-17 01:18:30,392 - INFO - Transformed 20 rows
+2026-04-17 01:18:30,392 - INFO - Starting load
+2026-04-17 01:18:30,395 - INFO - Loaded 20 rows
+2026-04-17 01:18:30,395 - ERROR - ETL failed
+Traceback (most recent call last):
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 182, in run_etl
+    update_last_email(df['email'].max())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 161, in update_last_email
+    cursor.execute("""
+    ~~~~~~~~~~~~~~^^^^
+    INSERT OR REPLACE INTO etl_control (key, value)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    VALUES ('last_email', ?)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+    """, (last_email,))
+    ^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: etl_control
+2026-04-17 01:18:46,106 - INFO - ETL started
+2026-04-17 01:18:46,106 - INFO - Starting extraction
+2026-04-17 01:18:46,367 - INFO - Extracted 20 rows
+2026-04-17 01:18:46,367 - INFO - Starting transformation
+2026-04-17 01:18:46,373 - INFO - Transformed 20 rows
+2026-04-17 01:18:46,373 - INFO - Starting load
+2026-04-17 01:18:46,376 - INFO - Loaded 20 rows
+2026-04-17 01:18:46,376 - ERROR - ETL failed
+Traceback (most recent call last):
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 182, in run_etl
+    update_last_email(df['email'].max())
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/tomiristulebayeva/PycharmProjects/PythonProject/Lab11/etl_pipeline.py", line 161, in update_last_email
+    cursor.execute("""
+    ~~~~~~~~~~~~~~^^^^
+    INSERT OR REPLACE INTO etl_control (key, value)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    VALUES ('last_email', ?)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+    """, (last_email,))
+    ^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: etl_control
+2026-04-17 01:22:16,150 - INFO - ETL started
+2026-04-17 01:22:16,151 - INFO - Starting extraction
+2026-04-17 01:22:16,419 - INFO - Extracted 20 rows
+2026-04-17 01:22:16,419 - INFO - Starting transformation
+2026-04-17 01:22:16,425 - INFO - Transformed 20 rows
+2026-04-17 01:22:16,426 - INFO - Starting load
+2026-04-17 01:22:16,428 - INFO - Loaded 20 rows
+2026-04-17 01:22:16,429 - INFO - ETL finished
+2026-04-17 01:23:03,563 - INFO - ETL started
+2026-04-17 01:23:03,564 - INFO - Starting extraction
+2026-04-17 01:23:03,813 - INFO - Extracted 20 rows
+2026-04-17 01:23:03,814 - INFO - Starting transformation
+2026-04-17 01:23:03,818 - INFO - Transformed 20 rows
+2026-04-17 01:23:03,818 - INFO - Starting load
+2026-04-17 01:23:03,821 - INFO - Loaded 20 rows
+2026-04-17 01:23:03,821 - INFO - ETL finished
+2026-04-22 01:35:44,974 - INFO - Extracted 20 rows
+2026-04-22 01:35:44,985 - INFO - Transformed 20 rows
+2026-04-22 01:35:44,987 - INFO - Loaded 20 rows
+2026-04-22 01:45:31,387 - INFO - Extracted 20 rows
+2026-04-22 01:45:31,397 - INFO - Transformed 20 rows
+2026-04-22 01:45:31,399 - INFO - Loaded 20 rows
+2026-04-22 01:45:35,930 - INFO - Extracted 20 rows
+2026-04-22 01:45:35,936 - INFO - Transformed 20 rows
+2026-04-22 01:45:35,938 - INFO - Loaded 20 rows
